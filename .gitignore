@@ -1,0 +1,28 @@
+# --- COMPILAÇÃO E BUILD ---
+out/
+bin/
+*.class
+
+# --- IDEs (IntelliJ, Eclipse, VS Code) ---
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+.vscode/
+.nb-gradle/
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+
+# --- SISTEMA OPERACIONAL ---
+.DS_Store
+Thumbs.db
+
+# --- ARQUIVOS DE LOG E TEMPORÁRIOS ---
+*.log
+tmp/
+temp/
